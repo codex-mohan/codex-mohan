@@ -1,56 +1,61 @@
-<div align="center">
+![A silver accretion disk bends around a black hole in a field of halftone stars.](assets/banner.png)
 
 # Mohana Krishna
-**Full Stack Engineer & AI Orchestration Developer**
 
-[![GitHub](https://img.shields.io/badge/GitHub-2A2421?style=for-the-badge&logo=github&logoColor=FF6B35)](https://github.com/codex-mohan)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-2A2421?style=for-the-badge&logo=linkedin&logoColor=FFB800)](https://linkedin.com/in/codex-mohan)
-[![Email](https://img.shields.io/badge/Email-2A2421?style=for-the-badge&logo=gmail&logoColor=E63946)](mailto:codexmohan@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-2A2421?style=for-the-badge&logo=instagram&logoColor=FF6B35)](https://www.instagram.com/morning_star_mgunner/)
+AI engineer building agent runtimes and developer tools in TypeScript, Rust and Python.
 
-*Full Stack Web Development • Deep Learning • AI Agents • LLM Orchestration*
+[Download my résumé (PDF)](latex-resume.pdf) · [Editable résumé (Word)](latex-resume.docx)
 
-</div>
+## Spectra
 
----
+I built Spectra for the part of a coding session where you want to see exactly what the agent changed. The terminal UI streams the response, shows the file diff and lets you return to an earlier session. Underneath it, the TypeScript and Rust SDKs handle model streaming and schema-validated tools.
 
-### Tech Arsenal
+In the terminal renderer, I batch incoming updates and render the visible messages so a long conversation takes less work to redraw.
 
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | ![Python](https://img.shields.io/badge/Python-2A2421?style=flat-square&logo=python&logoColor=FFB800) ![TypeScript](https://img.shields.io/badge/TypeScript-2A2421?style=flat-square&logo=typescript&logoColor=FF6B35) ![JavaScript](https://img.shields.io/badge/JavaScript-2A2421?style=flat-square&logo=javascript&logoColor=E63946) ![Rust](https://img.shields.io/badge/Rust-2A2421?style=flat-square&logo=rust&logoColor=FF6B35) |
-| **Frameworks** | ![Next.js](https://img.shields.io/badge/Next.js-2A2421?style=flat-square&logo=next.js&logoColor=E63946) ![PyTorch](https://img.shields.io/badge/PyTorch-2A2421?style=flat-square&logo=pytorch&logoColor=FF6B35) ![FastAPI](https://img.shields.io/badge/FastAPI-2A2421?style=flat-square&logo=fastapi&logoColor=FFB800) ![Node.js](https://img.shields.io/badge/Node.js-2A2421?style=flat-square&logo=node.js&logoColor=FF6B35) ![Tailwind](https://img.shields.io/badge/Tailwind-2A2421?style=flat-square&logo=tailwindcss&logoColor=FFB800) |
-| **Ecosystem** | ![Linux](https://img.shields.io/badge/Linux-2A2421?style=flat-square&logo=linux&logoColor=E63946) ![Git](https://img.shields.io/badge/Git-2A2421?style=flat-square&logo=git&logoColor=FF6B35) ![Tauri](https://img.shields.io/badge/Tauri-2A2421?style=flat-square&logo=tauri&logoColor=FFB800) ![Vite](https://img.shields.io/badge/Vite-2A2421?style=flat-square&logo=vite&logoColor=FF6B35) ![Bun](https://img.shields.io/badge/Bun-2A2421?style=flat-square&logo=bun&logoColor=E63946) |
+[![Source](assets/source.svg)](https://github.com/codex-mohan/spectra) [![TUI branch](assets/branch.svg)](https://github.com/codex-mohan/spectra/tree/feat/new-beginning)
 
----
+## Tech stack
 
-### Core Projects
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/stack-3.svg">
+  <img src="assets/stack-7.svg" width="100%" alt="TypeScript, Rust, Python, Go, SQL, PyTorch, Hugging Face, Mastra, MCP, Ollama, FastAPI, PostgreSQL, Redis, Docker, React, Next.js, OpenTUI, Tauri, Bun">
+</picture>
 
-#### [Spectra](https://github.com/codex-mohan/spectra) *(Flagship)*
-A fast and minimal AI agent library and SDK built for TypeScript and Rust environments.
+<details>
+<summary>Read the stack by area</summary>
 
-#### [NovaFlow](https://github.com/codex-mohan/novaflow)
-An intelligent desktop voice assistant featuring image/voice recognition and a modular, node-based user interface. Built with Tauri, Next.js, and Rust, running on Bun.
+| Area | Tools |
+| --- | --- |
+| Languages | TypeScript, Rust, Python, Go, SQL |
+| AI and agents | PyTorch, Hugging Face, Mastra, MCP, Ollama |
+| Backend and data | FastAPI, PostgreSQL, Redis, Docker |
+| Interfaces and runtime | React, Next.js, OpenTUI, Tauri, Bun |
 
-#### [Horizon](https://github.com/codex-mohan)
-An agentic AI assistant engineered using LangGraph, Next.js, and Docker to execute system-level operations and handle complex LLM orchestration states.
+</details>
 
----
+## Selected projects
 
-### Developer Analytics
+**[Branchcut](https://github.com/codex-mohan/branchcut)** · Rust filesystem query engine. It compiles glob patterns together and prunes directories that cannot contain a match. On a synthetic 16,000-file Windows workload, median warm queries took **22.1 ms**, compared with **37.5 ms** for fast-glob.
 
-<div align="center">
+**[TalentLens](https://github.com/codex-mohan/TalentLens)** · A CPU retrieval pipeline for **100,000 candidate profiles**. Lexical and semantic retrieval narrow the pool before a cross-encoder reranks the top 1,000. With features and embeddings precomputed, the offline ranking run took 120.9 seconds.
 
-[![Codex-Mohan GitHub Stats](https://github-readme-stats.vercel.app/api?username=codex-mohan&show_icons=true&theme=calm&bg_color=1A1614&title_color=FF6B35&text_color=E0D5D0&icon_color=FFB800&hide_border=true)](https://github.com/codex-mohan)
-[![Codex-Mohan Streak Stats](https://github-readme-streak-stats.herokuapp.com/?user=codex-mohan&theme=dark&background=1A1614&fire=FF6B35&ring=FFB800&currStreakNum=FFB800&sideLabels=E0D5D0&stroke=1A1614&hide_border=true)](https://github.com/codex-mohan)
+**[Rivet](https://github.com/codex-mohan/rivet)** · A Go standard-library process supervisor. It starts dependent services when their TCP or HTTP readiness checks pass and cleans up their process trees on exit.
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=codex-mohan&layout=compact&theme=calm&bg_color=1A1614&title_color=FF6B35&text_color=E0D5D0&icon_color=FFB800&hide_border=true)](https://github.com/codex-mohan)
+## GitHub activity
 
-</div>
+![Year-to-date contribution calendar and activity statistics](assets/activity.svg)
 
----
+Active days count any GitHub contribution. Commit days count dates with at least one GitHub-counted commit. Streaks use consecutive active days through the last complete UTC day. A dash means the metric is awaiting its first authenticated refresh.
 
-<div align="center">
-  <p><i>Building lightweight, low-latency applications at the network and model edge.</i></p>
-  <a href="mailto:codexmohan@gmail.com">Initiate Systems Collaboration</a>
-</div>
+## Experience
+
+**ReasonateAI · AI/ML Engineer Intern**  
+Built checkpoint recovery and conversation branching for an AI coding workspace. Docker workers restored files from Git checkpoints, while persisted events let the browser replay an interrupted run.
+
+**Kliky.ai · Backend Developer & ML Programmer**  
+Built an image-generation backend, trained a mixture-of-experts diffusion model and used an aesthetics classifier to curate training images. I also curated an exhibition of the team’s generated work at Al-Hamra Tower in Kuwait.
+
+**Third prize · Gnani.ai / Inya.ai Buildathon**  
+Built a financial voice assistant as a solo entrant, including interruption handling and escalation to a human.
+
+[![LinkedIn](assets/linkedin.svg)](https://www.linkedin.com/in/codex-mohan/) · [Email](mailto:codexmohan@gmail.com)
